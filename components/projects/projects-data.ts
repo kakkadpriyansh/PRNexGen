@@ -86,7 +86,13 @@ export const projects: Project[] = [
       ],
       ourSolution: "PRNexGen designed and developed a visually immersive travel platform using Next.js, Node.js, and MongoDB Atlas. We integrated SSR for performance and SEO, and provided a complete admin dashboard.",
       finalOutcome: "Avid Explorers launched a robust scalable platform that serves as their primary lead generation channel with highly dynamic trip planning capabilities.",
-      gallery: ["/projects/avid-explorers.png"],
+      gallery: [
+        "/projects/avid-explorers.png",
+        "/Avid Image/Screenshot 2026-02-17 171318.png",
+        "/Avid Image/Screenshot 2026-02-17 171333.png",
+        "/Avid Image/Screenshot 2026-02-17 171403.png",
+        "/Avid Image/Screenshot 2026-02-17 171416.png",
+      ],
       features: [
         "Dynamic Trip Planning",
         "Rich Media Blogs",
@@ -144,7 +150,10 @@ export const projects: Project[] = [
       ],
       ourSolution: "We built the platform using Next.js and PostgreSQL, providing a robust custom CMS. We seamlessly integrated Razorpay for transactions and implemented advanced real-time analytics for the admin.",
       finalOutcome: "The Happy Feet e-commerce site launched successfully with a 98 Lighthouse performance score, significantly increasing online sales and inventory tracking efficiency.",
-      gallery: ["/projects/happy-feet.png"],
+      gallery: [
+        "/projects/happy-feet.png",
+        "/happyfeet-ss.png",
+      ],
       features: [
         "Real-time Analytics",
         "Secure Payments via Razorpay",
@@ -202,7 +211,14 @@ export const projects: Project[] = [
       ],
       ourSolution: "We developed a Next.js and MongoDB platform utilizing Redis and BullMQ for robust, scalable queue-based processing of heavy tasks like certification generation and mass commission calculations.",
       finalOutcome: "A highly reliable enterprise management platform that seamlessly handles thousands of concurrent operations, drastically reducing manual administrative overhead.",
-      gallery: ["/projects/bdvh-crm.png"],
+      gallery: [
+        "/projects/bdvh-crm.png",
+        "/BDVH Software/Screenshot 2026-02-12 131730.png",
+        "/BDVH Software/Screenshot 2026-02-12 131806.png",
+        "/BDVH Software/Screenshot 2026-02-12 131937.png",
+        "/BDVH Software/Screenshot 2026-02-12 132011.png",
+        "/BDVH Software/Screenshot 2026-02-12 132751.png",
+      ],
       features: [
         "Franchise Management System",
         "Automated Student Enrollments",
@@ -263,7 +279,7 @@ export const projects: Project[] = [
       gallery: [
         "/gaurisiddhi/ss-1.png",
         "/gaurisiddhi/ss-2.png",
-        "/gaurisiddhi/ss-3.png"
+        "/gaurisiddhi/ss-3.png",
       ],
       features: [
         "Puja & Service Bookings",
@@ -323,7 +339,9 @@ export const projects: Project[] = [
       ],
       ourSolution: "Built a state-of-the-art AI SaaS using Next.js 14, Node.js, and MongoDB. Integrated Twilio for voice, Redis for caching, and deployed on AWS EC2. Implemented sophisticated RAG pipelines for contextual, human-like voice conversations.",
       finalOutcome: "A highly advanced, production-ready enterprise AI platform capable of handling automated multilingual calls and intricate booking workflows for diverse industries.",
-      gallery: ["/callupia/screenshot-1.png"],
+      gallery: [
+        "/callupia/screenshot-1.png",
+      ],
       features: [
         "RAG-powered Knowledge Bases",
         "Natural Multilingual Voice Conversations",
@@ -381,7 +399,13 @@ export const projects: Project[] = [
       ],
       ourSolution: "Crafted a vibrant Next.js and Tailwind CSS website with clear calls-to-action, engaging program descriptions, and targeted landing pages for both student enrollments and franchise opportunities.",
       finalOutcome: "A powerful marketing asset that successfully educates prospects and captures high-quality leads for their Ludhiana center and wider franchise network.",
-      gallery: ["/projects/bdvh-institute.png"],
+      gallery: [
+        "/projects/bdvh-institute.png",
+        "/BDVH image/Screenshot 2026-02-17 171904.png",
+        "/BDVH image/Screenshot 2026-02-17 171921.png",
+        "/BDVH image/Screenshot 2026-02-17 171945.png",
+        "/BDVH image/Screenshot 2026-02-17 172013.png",
+      ],
       features: [
         "Conversion-focused Design",
         "Cognitive Curriculum Showcase",
@@ -441,7 +465,9 @@ export const projects: Project[] = [
       finalOutcome: "A world-class digital flagship representing the Zeovus conglomerate, enhancing brand perception across overseas partners and corporate stakeholders.",
       gallery: [
         "/projects/zeovus/hero.jpg",
+        "/projects/zeovus/hero.png",
         "/projects/zeovus/admin-dashboard.png",
+        "/projects/zeovus/quality-assurance.png",
       ],
       features: [
         "Global Corporate Division Showcase",
@@ -504,6 +530,7 @@ export const projects: Project[] = [
       gallery: [
         "/projects/zeovus-life/hero.png",
         "/projects/zeovus-life/admin-dashboard.png",
+        "/projects/zeovus-life/preview.png",
       ],
       features: [
         "800+ SKU Formulation Directory",
@@ -566,6 +593,7 @@ export const projects: Project[] = [
       gallery: [
         "/projects/jeel-mobile/hero.png",
         "/projects/jeel-mobile/admin-dashboard.png",
+        "/projects/jeel-mobile/logo.png",
       ],
       features: [
         "Mobile-First Responsive Interface",
@@ -598,6 +626,84 @@ export const projects: Project[] = [
       },
     },
   },
+
+  /* ── 10. Biloak – Luxury Diamond Jewellery Configurator ─── */
+  {
+    id: "biloak",
+    name: "Biloak",
+    shortDesc: "A real-time diamond jewellery configurator that prices made-to-measure pieces from 667,000 live certified GIA stones.",
+    longDesc: "Built for an Italian luxury fine-jewellery brand, this full-stack platform lets customers configure eternity rings, tennis bracelets, necklaces and earrings — selecting diamond shape, carat, colour, clarity and size — and instantly see a price sourced from real, in-stock certified diamonds. A min-cost max-flow algorithm assigns stones uniquely per piece. It covers EU VAT across 27 countries, 5 languages, and a supplier reservation API, all backed by a comprehensive admin price-audit dashboard.",
+    category: "E-commerce",
+    tags: ["Next.js 15", "TypeScript", "MariaDB", "Node.js", "Tailwind CSS", "Framer Motion", "Algorithms", "i18n", "Stripe"],
+    status: "Ongoing",
+    image: "/Biloak Image/Screenshot 2026-11-23 122335.png",
+    accentColor: "#b8860b",
+    liveUrl: "https://next.biloak.com",
+    clientName: "Bruno Di Stefano – Alta Gioielleria",
+    featured: true,
+    detail: {
+      clientBackground: "Bruno Di Stefano is the founder of Alta Gioielleria, an Italian fine-jewellery brand offering made-to-measure diamond pieces — eternity rings, tennis bracelets, necklaces and earrings — each built from GIA-certified stones sourced from multiple international suppliers.",
+      businessProblem: "The brand needed an online configurator that showed customers real, live prices based on actual certified diamonds in stock — not a fixed price list — while handling 667,000+ stone records from multiple suppliers, 2,232 products, complex EU VAT rules across 27 countries, and 5 languages.",
+      projectGoals: [
+        "Build a step-by-step jewellery configurator showing only priceable combinations in real time",
+        "Price 44,640 configurations daily from live certified diamond inventory in under 3 minutes",
+        "Assign GIA certificates uniquely per piece using a min-cost max-flow algorithm",
+        "Handle EU VAT for 27 countries, multi-currency pricing, and 5 fully translated languages",
+        "Deliver a full admin dashboard with price audit, inventory management, and order handling",
+        "Integrate supplier stone reservation API and harden the platform with a full security audit",
+      ],
+      ourSolution: "PRNexGen architected and built the entire platform — frontend, backend, database, deployment and documentation. The pricing engine moved from slow SQL queries to in-memory processing of a filtered inventory snapshot, cutting the daily price-list calculation from 3 hours 10 minutes to under 3 minutes. A min-cost max-flow algorithm assigns stones to bill-of-materials lines ensuring each GIA certificate is used exactly once at the lowest total cost. An automatic multi-step fallback raised priced configurations from ~45% to over 80%. The customer-facing configurator shows live prices at every step, displays the exact certified stones selected, and detects the visitor's country via IP geolocation to apply the correct VAT rate.",
+      finalOutcome: "A production-ready luxury CPQ platform currently in final testing, with daily pricing reduced from 3+ hours to under 3 minutes, over 80% of 44,640 configurations priced from real inventory, full EU VAT compliance across 27 countries, and a five-language storefront with per-language SEO.",
+      gallery: [
+        "/Biloak Image/Screenshot 2026-11-23 122335.png",
+        "/Biloak Image/Screenshot 2026-11-23 122357.png",
+        "/Biloak Image/Screenshot 2026-11-23 122431.png",
+        "/Biloak Image/Screenshot 2026-11-23 122536.png",
+        "/Biloak Image/Screenshot 2026-11-23 122555.png",
+      ],
+      features: [
+        "Real-Time Diamond Configurator (shape, carat, colour, clarity, size)",
+        "Min-Cost Max-Flow Stone Assignment Engine",
+        "667,000+ Live GIA-Certified Diamond Inventory",
+        "EU VAT for 27 Countries + Multi-Currency Pricing",
+        "5 Languages with Localized URLs & SEO Metadata",
+        "Admin Price Audit — Full Price Breakdown per Configuration",
+        "Supplier Stone Reservation API Integration",
+        "Full Security Hardening (JWT, PBKDF2, CSP, HSTS, Rate Limiting)",
+      ],
+      stats: [
+        { value: "3 min", label: "Daily Price List (was 3h 10m)" },
+        { value: "80%+", label: "Configurations Priced" },
+        { value: "667k+", label: "Live Diamonds in Inventory" },
+        { value: "27", label: "EU Countries with VAT" },
+      ],
+      challenges: [
+        {
+          title: "Pricing 44,640 Configurations Daily at Speed",
+          problem: "Running the full price list via SQL queries took over 3 hours each day, making real-time pricing impossible.",
+          solution: "Moved to in-memory processing of a pre-filtered inventory snapshot. The same calculation now completes in under 3 minutes with identical results, verified line by line against the original output.",
+        },
+        {
+          title: "Unique Stone Assignment Across Thousands of Pieces",
+          problem: "Each GIA certificate can only appear in one piece, and stones within a piece must be uniform — with bill-of-materials lines often having overlapping size ranges competing for the same stones.",
+          solution: "Implemented a min-cost max-flow assignment algorithm that respects uniqueness and uniformity constraints while minimising total stone cost across all competing configurations.",
+        },
+        {
+          title: "EU VAT Compliance Across 27 Countries",
+          problem: "EU OSS rules require displaying and charging the correct VAT rate per customer country, with different rates per country and product type, plus non-EU handling.",
+          solution: "Built an IP geolocation detection layer with a manual country selector, a full VAT and countries table in the admin, and per-country order legal confirmations including withdrawal rights.",
+        },
+      ],
+      testimonial: {
+        name: "Bruno Di Stefano",
+        role: "Founder",
+        company: "Alta Gioielleria",
+        avatar: "BD",
+        review: "Every price line was checked. The configurator works exactly as the business requires — real stones, real prices, real certificates. The technical depth here is exceptional.",
+        rating: 5,
+      },
+    },
+  },
 ]
 
 /* ── Supporting exports ──────────────────────────────────── */
@@ -611,8 +717,8 @@ export const CATEGORIES: ProjectCategory[] = [
 ]
 
 export const projectStats = [
-  { value: "9", label: "Projects Completed" },
-  { value: "9", label: "Happy Clients" },
+  { value: "10", label: "Projects Completed" },
+  { value: "10", label: "Happy Clients" },
   { value: "5", label: "Industries Served" },
 ]
 
