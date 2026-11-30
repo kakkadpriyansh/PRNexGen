@@ -1,5 +1,6 @@
 "use client"
 
+import Image from "next/image"
 import { motion } from "framer-motion"
 import { HiArrowRight } from "react-icons/hi"
 import { FiMessageCircle, FiZap, FiShield, FiGlobe } from "react-icons/fi"
@@ -99,8 +100,8 @@ export default function ContactHero() {
               <div className="absolute inset-8 rounded-full border border-dashed border-cyan-200 animate-spin" style={{ animationDuration: "30s" }} />
               <div className="relative w-36 h-36 lg:w-44 lg:h-44 rounded-full bg-gradient-to-br from-blue-600 via-purple-600 to-indigo-600 shadow-2xl flex items-center justify-center">
                 <div className="flex flex-col items-center gap-2 select-none">
-                  <div className="w-10 h-10 lg:w-12 lg:h-12 rounded-xl bg-white/20 backdrop-blur-sm border border-white/30 flex items-center justify-center shadow-lg">
-                    <span className="text-white font-black text-lg lg:text-xl leading-none">P</span>
+                  <div className="w-10 h-10 lg:w-12 lg:h-12 rounded-xl overflow-hidden border border-white/30 shadow-lg">
+                    <Image src="/fevilogo.jpg" alt="PRNexGen Logo" width={48} height={48} className="w-full h-full object-cover" />
                   </div>
                   <span className="text-white font-black text-sm lg:text-base tracking-tight leading-none">PRNexGen</span>
                 </div>
