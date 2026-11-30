@@ -8,6 +8,7 @@ import type { Project } from "../projects-data"
 export default function DetailTestimonial({ project }: { project: Project }) {
   const { testimonial } = project.detail
   const { accentColor } = project
+  if (!testimonial) return null
 
   return (
     <section className="py-20 bg-gray-50">
