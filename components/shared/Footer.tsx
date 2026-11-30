@@ -1,4 +1,5 @@
 import Link from "next/link"
+import Image from "next/image"
 import { HiMail, HiPhone, HiLocationMarker } from "react-icons/hi"
 import { FaLinkedin, FaInstagram, FaTwitter, FaFacebook, FaWhatsapp } from "react-icons/fa"
 
@@ -34,7 +35,9 @@ export default function Footer() {
           {/* Brand */}
           <div>
             <Link href="/" className="flex items-center gap-2 mb-4">
-              <div className="w-8 h-8 rounded-lg btn-gradient flex items-center justify-center text-white font-black text-sm">P</div>
+              <div className="w-8 h-8 rounded-lg overflow-hidden flex-shrink-0 ring-1 ring-white/10">
+                <Image src="/fevilogo.jpg" alt="PRNexGen Logo" width={32} height={32} className="w-full h-full object-cover" />
+              </div>
               <span className="font-black text-xl gradient-text">PRNexGen</span>
             </Link>
             <p className="text-gray-400 text-sm leading-relaxed mb-5">
