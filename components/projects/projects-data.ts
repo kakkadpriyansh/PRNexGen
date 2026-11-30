@@ -281,7 +281,7 @@ export const projects: Project[] = [
     status: "Completed",
     image: "/kevalam/1.png",
     accentColor: "#1d4ed8",
-    liveUrl: "#",
+    liveUrl: "https://kevalameducation.com/",
     clientName: "Kevalam Education",
     featured: true,
     detail: {
